@@ -577,6 +577,10 @@ export const basicCoins: BasicCoin[] = [
         address: 'CAS3J7GYLGXMF6TDJBBYYSE3HQ6BBSMLNUQ34T6TZMYMW2EVH34XOWMA',
         decimals: 7,
       },
+      [ChainId.XLMT]: {
+        address: 'CDLZFC3SYJYDZT7K67VZ75HPJVIEUVNIXF47ZG2FB2RMQQVU2HHGCYSC',
+        decimals: 7,
+      },
     },
   },
   // > Fogo
@@ -1045,6 +1049,10 @@ export const basicCoins: BasicCoin[] = [
       },
       [ChainId.XLM]: {
         address: 'CCW67TSZV3SSS2HXMBQ5JFGCKJNXKZM7UQUWUZPUTHXSTZLEO7SJMI75',
+        decimals: 7,
+      },
+      [ChainId.XLMT]: {
+        address: 'CBIELTK6YBZJU5UP2WWQEUCYKLPU6AUNZ2BQ4WWFEIE3USCIHMXQDAMA',
         decimals: 7,
       },
       [ChainId.OPST]: {
@@ -4065,6 +4073,16 @@ export const wrappedTokens: { [ChainId: string]: StaticToken } = {
     symbol: CoinKey.XLM,
     coinKey: CoinKey.XLM,
     chainId: ChainId.XLM,
+    decimals: 7,
+    logoURI:
+      'https://lifinance.github.io/types/src/assets/icons/chains/stellar.svg',
+  },
+  [ChainId.XLMT]: {
+    address: 'CDLZFC3SYJYDZT7K67VZ75HPJVIEUVNIXF47ZG2FB2RMQQVU2HHGCYSC',
+    name: 'Stellar',
+    symbol: CoinKey.XLM,
+    coinKey: CoinKey.XLM,
+    chainId: ChainId.XLMT,
     decimals: 7,
     logoURI:
       'https://lifinance.github.io/types/src/assets/icons/chains/stellar.svg',
