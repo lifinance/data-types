@@ -30,4 +30,26 @@ export const supportedSTLChains: STLChain[] = [
       ],
     },
   },
+  {
+    key: ChainKey.XLMT,
+    chainType: ChainType.STL,
+    name: 'Stellar Testnet',
+    coin: CoinKey.XLM,
+    id: ChainId.XLMT,
+    mainnet: false,
+    logoURI:
+      'https://lifinance.github.io/types/src/assets/icons/chains/stellar.svg',
+    faucetUrls: ['https://lab.stellar.org/account/fund'],
+    metamask: {
+      chainId: ChainId.XLMT.toString(),
+      blockExplorerUrls: ['https://stellar.expert/explorer/testnet/'],
+      chainName: 'Stellar Testnet',
+      nativeCurrency: {
+        name: 'Stellar',
+        symbol: 'XLM',
+        decimals: 7,
+      },
+      rpcUrls: ['https://soroban-testnet.stellar.org'],
+    },
+  },
 ]
