@@ -1,6 +1,6 @@
 {
   "name": "@lifi/data-types",
-  "version": "8.0.0",
+  "version": "8.1.0",
   "description": "Data types for the LI.FI stack",
   "keywords": [
     "sdk",
@@ -84,7 +84,7 @@
     ]
   },
   "dependencies": {
-    "@lifi/types": "0.0.0-preview-3f294e7"
+    "@lifi/types": "0.0.0-preview-eac6cae"
   },
   "devDependencies": {
     "@changesets/changelog-github": "^1.0.1",

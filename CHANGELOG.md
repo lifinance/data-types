@@ -1,5 +1,11 @@
 # Changelog
 
+## 8.1.0
+
+### Minor Changes
+
+- [#302](https://github.com/lifinance/data-types/pull/302) [`3aa89f6`](https://github.com/lifinance/data-types/commit/3aa89f6e313e1eae5da8f2ae02f3632f23162e62) Thanks [@thesems](https://github.com/thesems)! - Add the Stellar Testnet chain (`ChainId.XLMT`) with native XLM and Circle USDC.
+
 ## 8.0.0
 
 ### Major Changes
