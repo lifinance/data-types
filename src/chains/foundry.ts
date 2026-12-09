@@ -71,6 +71,7 @@ export const foundryChainNameMap: Record<ChainId, string> = {
   [ChainId.ARC]: 'arc',
   [ChainId.INJ]: 'injective',
   [ChainId.ELY]: 'elysium',
+  [ChainId.ALP]: 'alpen',
   [ChainId.OPST]: 'optimismsepolia',
   [ChainId.BAST]: 'basesepolia',
   [ChainId.ARBS]: 'arbitrumsepolia',

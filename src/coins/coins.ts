@@ -3397,6 +3397,34 @@ export const basicCoins: BasicCoin[] = [
     },
   },
 
+  // > Alpen (BTC is the gas coin, 18 decimals at the EVM level)
+  {
+    key: CoinKey.ABTC,
+    name: 'Bitcoin',
+    logoURI: 'https://assets.coingecko.com/coins/images/1/standard/bitcoin.png',
+    verified: true,
+    chains: {
+      [ChainId.ALP]: {
+        address: '0x0000000000000000000000000000000000000000',
+        decimals: 18,
+        symbol: 'BTC',
+      },
+    },
+  },
+
+  {
+    key: CoinKey.WABTC,
+    name: 'Wrapped Alpen BTC',
+    logoURI: 'https://assets.coingecko.com/coins/images/1/standard/bitcoin.png',
+    verified: true,
+    chains: {
+      [ChainId.ALP]: {
+        address: '0xA2903243F20eEdE1839Cb07Ee5ce6b2Ba5820000',
+        decimals: 18,
+      },
+    },
+  },
+
   // > Bitcoin
   {
     key: CoinKey.BTC,
@@ -4248,6 +4276,15 @@ export const wrappedTokens: { [ChainId: string]: StaticToken } = {
     name: 'Wrapped HYPE',
     logoURI:
       'https://static.debank.com/image/hyper_token/logo_url/0x5555555555555555555555555555555555555555/752e760ec0b1a17b81c7535e09e76ef8.png',
+  },
+  [ChainId.ALP]: {
+    address: '0xA2903243F20eEdE1839Cb07Ee5ce6b2Ba5820000',
+    symbol: CoinKey.WABTC,
+    decimals: 18,
+    chainId: ChainId.ALP,
+    coinKey: CoinKey.WABTC,
+    name: 'Wrapped Alpen BTC',
+    logoURI: 'https://assets.coingecko.com/coins/images/1/standard/bitcoin.png',
   },
   [ChainId.OPST]: {
     address: '0x4200000000000000000000000000000000000006',
