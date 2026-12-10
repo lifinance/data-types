@@ -1,5 +1,11 @@
 # Changelog
 
+## 8.2.0
+
+### Minor Changes
+
+- [#304](https://github.com/lifinance/data-types/pull/304) [`a36d9d3`](https://github.com/lifinance/data-types/commit/a36d9d3497fb3d4e59be6e85858614eca7fb2edb) Thanks [@jamado95](https://github.com/jamado95)! - Add the Alpen chain.
+
 ## 8.1.0
 
 ### Minor Changes
