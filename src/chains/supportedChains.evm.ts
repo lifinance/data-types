@@ -1938,4 +1938,29 @@ export const supportedEVMChains: EVMChain[] = [
       rpcUrls: ['https://rpc.elysium.kinetiq.xyz'],
     },
   },
+
+  // 29032 - Alpen
+  {
+    key: ChainKey.ALP,
+    chainType: ChainType.EVM,
+    name: 'Alpen',
+    coin: CoinKey.ABTC,
+    id: ChainId.ALP,
+    mainnet: true,
+    logoURI:
+      'https://raw.githubusercontent.com/lifinance/types/main/src/assets/icons/chains/alpen.svg',
+    multicallAddress: multicallAddresses[ChainId.ALP],
+    relayerSupported: false,
+    metamask: {
+      chainId: prefixChainId(ChainId.ALP),
+      blockExplorerUrls: ['https://explorer.mainnet.alpen.org/'],
+      chainName: 'Alpen',
+      nativeCurrency: {
+        name: 'Bitcoin',
+        symbol: 'BTC',
+        decimals: 18,
+      },
+      rpcUrls: ['https://alpen.mainnet.alpen.org'],
+    },
+  },
 ]

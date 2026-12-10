@@ -84,7 +84,7 @@
     ]
   },
   "dependencies": {
-    "@lifi/types": "20.3.0"
+    "@lifi/types": "20.4.0"
   },
   "devDependencies": {
     "@changesets/changelog-github": "^1.0.1",
