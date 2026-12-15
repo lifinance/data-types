@@ -191,8 +191,8 @@ importers:
   .:
     dependencies:
       '@lifi/types':
-        specifier: 20.4.0
-        version: 20.4.0
+        specifier: 0.0.0-preview-0556288
+        version: 0.0.0-preview-0556288
     devDependencies:
       '@changesets/changelog-github':
         specifier: ^1.0.1
@@ -504,8 +504,8 @@ packages:
   '@jridgewell/trace-mapping@0.3.31':
     resolution: {integrity: sha512-zzNR+SdQSDJzc8joaeP8QQoCQr8NuYx2dIIytl1QeBEZHJ9uW6hebsrYgbz8hJwUQao3TWCMtmfV8Nu1twOLAw==}
 
-  '@lifi/types@20.4.0':
-    resolution: {integrity: sha512-ia8J2781uuji9PtWmvVKu964dzKnJV1jlv4OwRvRtoPea/Qf7xSSY/MiDsp1NWrxRPJeYu+BG8fy5wR1jq6qqA==}
+  '@lifi/types@0.0.0-preview-0556288':
+    resolution: {integrity: sha512-OsZy57y3cy/xw/Tg58rPyC4WkUWlYSGfyqKNk4cyuuEkDLqIAMubtao0OFkPdG2w6jDytoIpjo0cnZiqK6O9gQ==}
 
   '@manypkg/find-root@3.1.0':
     resolution: {integrity: sha512-BcSqCyKhBVZ5YkSzOiheMCV41kqAFptW6xGqYSTjkVTl9XQpr+pqHhwgGCOHQtjDCv7Is6EFyA14Sm5GVbVABA==}
@@ -2717,7 +2717,7 @@ snapshots:
       '@jridgewell/resolve-uri': 3.1.2
       '@jridgewell/sourcemap-codec': 1.5.5
 
-  '@lifi/types@20.4.0': {}
+  '@lifi/types@0.0.0-preview-0556288': {}
 
   '@manypkg/find-root@3.1.0':
     dependencies:
