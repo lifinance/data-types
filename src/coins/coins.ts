@@ -3265,6 +3265,10 @@ export const basicCoins: BasicCoin[] = [
         address: 'CDTKPWPLOURQA2SGTKTUQOWRCBZEORB4BWBOMJ3D3ZTQQSGE5F6JBQLV',
         decimals: 7,
       },
+      [ChainId.XLMT]: {
+        address: 'CCUUDM434BMZMYWYDITHFXHDMIVTGGD6T2I5UKNX5BSLXLW7HVR4MCGZ',
+        decimals: 7,
+      },
     },
   },
 
