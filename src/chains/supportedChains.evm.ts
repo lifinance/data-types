@@ -892,31 +892,6 @@ export const supportedEVMChains: EVMChain[] = [
     },
   },
 
-  // 2741 - Abstract
-  {
-    key: ChainKey.ABS,
-    chainType: ChainType.EVM,
-    name: 'Abstract',
-    coin: CoinKey.ETH,
-    id: ChainId.ABS,
-    mainnet: true,
-    logoURI:
-      'https://raw.githubusercontent.com/lifinance/types/main/src/assets/icons/chains/abstract.svg',
-    multicallAddress: multicallAddresses[ChainId.ABS],
-
-    metamask: {
-      chainId: prefixChainId(2741),
-      blockExplorerUrls: ['https://abscan.org/'],
-      chainName: 'Abstract',
-      nativeCurrency: {
-        name: 'Ethereum',
-        symbol: 'ETH',
-        decimals: 18,
-      },
-      rpcUrls: ['https://api.mainnet.abs.xyz'],
-    },
-  },
-
   // 80094 - Berachain
   {
     key: ChainKey.BER,

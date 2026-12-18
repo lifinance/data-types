@@ -11,7 +11,6 @@ export const foundryChainNameMap: Record<ChainId, string> = {
   [ChainId.VAN]: 'vana',
   [ChainId.SOE]: 'soneium',
   [ChainId.RON]: 'ronin',
-  [ChainId.ABS]: 'abstract',
   [ChainId.APE]: 'apechain',
   [ChainId.TLO]: 'telos',
   [ChainId.ETL]: 'etherlink',
