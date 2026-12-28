@@ -1,5 +1,11 @@
 # Changelog
 
+## 8.3.0
+
+### Minor Changes
+
+- [#308](https://github.com/lifinance/data-types/pull/308) [`2f468c6`](https://github.com/lifinance/data-types/commit/2f468c6637a89a0038d3f6163f6f62949be4ab90) Thanks [@thesems](https://github.com/thesems)! - Add Circle EURC on Stellar Testnet (`ChainId.XLMT`).
+
 ## 8.2.0
 
 ### Minor Changes
